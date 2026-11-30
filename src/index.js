@@ -22,8 +22,8 @@ export default {
     if (url.pathname === "/health" && request.method === "GET") {
       return Response.json({
         status: "online",
-        project: "PRELIMS28",
-        message: "API connection successful"
+        project: "UPSC PREP 2028",
+        message: "UPSC PREP 2028 API connection successful"
       }, { headers });
     }
 
